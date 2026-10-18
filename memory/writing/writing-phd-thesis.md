@@ -7,7 +7,8 @@ tags: [publication, physics, particle-physics, cern, writing]
 status: active
 visibility: public
 created: 2026-07-02
-updated: 2026-07-29
+updated: 2026-10-16
+published: '2019-06-28'
 related: [education-debrecen-phd, project-susy-single-lepton]
 source: agent
 ---

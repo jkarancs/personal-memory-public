@@ -7,7 +7,8 @@ tags: [writing, data-analysis, statistics, physics]
 status: active
 visibility: public
 created: 2026-07-02
-updated: 2026-07-03
+updated: 2026-10-16
+published: '2020-04-23'
 related: [skill-large-scale-data-analysis]
 source: agent
 ---

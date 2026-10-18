@@ -7,7 +7,8 @@ tags: [writing, ai-engineering, agentic, knowledge-base]
 status: active
 visibility: public
 created: 2026-07-02
-updated: 2026-07-03
+updated: 2026-10-16
+published: '2026-06-09'
 related: [skill-agentic-knowledge-base]  # 1 link(s) to non-exported memories removed by `hub export`
 source: agent
 ---

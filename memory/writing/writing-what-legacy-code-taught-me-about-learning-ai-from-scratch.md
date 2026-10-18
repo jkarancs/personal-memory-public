@@ -7,7 +7,8 @@ tags: [writing, ai-engineering, machine-learning, pytorch, cern, learning]
 status: active
 visibility: public
 created: 2026-07-05
-updated: 2026-07-05
+updated: 2026-10-16
+published: '2026-07-05'
 related: [project-weightlifting, skill-pytorch, skill-transformers, project-cms-pixel-detector]
 source: agent
 ---

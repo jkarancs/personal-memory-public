@@ -7,7 +7,8 @@ tags: [publication, physics, particle-physics, cern, writing]
 status: active
 visibility: public
 created: 2026-07-03
-updated: 2026-07-03
+updated: 2026-10-16
+published: '2015-05-15'
 related: [project-cms-pixel-detector]
 source: agent
 ---
