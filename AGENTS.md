@@ -12,7 +12,7 @@ Run these from this repo's root; the CLI comes from the private store's uv-manag
 | Preview the next export | `cd ../personal-memory && .venv/bin/hub export --dest ../personal-memory-public --dry-run` | Source store's `hub.toml`; changes nothing |
 
 ## Regenerating
-Run from the private content repo, then review the diff here before committing or pushing:
+Run from the private content repo, then review the diff here before committing or pushing. Exception: the Logbook publisher (`logbook publish`) commits and pushes, without that review, the export of exactly one `writing` memory tagged `linkedin` per post the user approved in Grok Bot, with its `README.md` index lines, under the publication guard in [Logbook/AGENTS.md](../Logbook/AGENTS.md#publication-guard). Every other export, documentation changes included, keeps the review:
 
 ```bash
 cd ../personal-memory
@@ -29,7 +29,7 @@ The export selects only `visibility: public` + `status: active` memories. It str
 
 ## Judgment Boundaries
 **NEVER**
-- Commit or push before the user reviews the exact diff — this is the final gate for public content, and also applies to documentation-only changes.
+- Commit or push before the user reviews the exact diff — this is the final gate for public content, and also applies to documentation-only changes. Exception: the Logbook publisher (`logbook publish`) commits and pushes the export of exactly one `writing` memory tagged `linkedin`, plus its `README.md` index lines, per post the user approved in Grok Bot, and only when every condition of the publication guard in [Logbook/AGENTS.md](../Logbook/AGENTS.md#publication-guard) holds; that approval is the publish decision. Any other commit or push still needs the user's review.
 - Write secrets, tokens, or credentials into files or work records — reference names and their store instead.
 
 **PROCEED**
