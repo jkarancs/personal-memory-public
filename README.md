@@ -4,7 +4,7 @@
 the `visibility: public`, `status: active` subset of a private MemoryHub store and is
 itself a valid read-only hub store. Manual edits are overwritten on the next export.
 
-88 memories.
+89 memories.
 
 ## bio (2)
 
@@ -98,11 +98,12 @@ itself a valid read-only hub store. Manual edits are overwritten on the next exp
 - [Remote-first working style](memory/preference/preference-remote-first.md) — Highly productive working independently from a home office.
 - [Spec-driven, high quality standards](memory/preference/preference-spec-driven-quality.md) — Writes detailed specs and holds high standards even when AI generates the code.
 
-## writing (14)
+## writing (15)
 
 - [CMS Collaboration publications (1,000+)](memory/writing/writing-cms-publications.md) — Co-author on 1,000+ peer-reviewed CMS publications; personal contributions in SUSY and Pixel work.
 - [COVID-19 super-spreaders - a data-driven analysis (2020)](memory/writing/writing-covid-superspreader-analysis.md) — Public analysis arguing super-spreader events break SEIR models; a physicist's data-driven take.
 - [Cutting agent cost](memory/writing/writing-cutting-agent-cost.md) — Cascade-a reduced measured coding-task cost by 70.5% on 13 golden tasks, with the crucial limit that escalation was never exercised.
+- [Nearly forty product phases, and what they cost in review](memory/writing/writing-nearly-forty-product-phases-and-what-they-cost-in-review.md) — Part 2 of a retrospective: Claude, as my coding agent, took a desktop app from phase 4 to phase 42, and several of those phases checked the work rather than adding to it.
 - [CMS pixel detector operational experience (JINST 2015)](memory/writing/writing-paper-pixel-operations-2014.md) — Operational and performance results of the CMS pixel detector, presented at PIXEL2014; large fraction of measurements self-made.
 - [CMS pixel detector operations in Run II (JINST 2016)](memory/writing/writing-paper-pixel-run2-operations.md) — Operational, monitoring, and performance results of the CMS pixel detector, presented at PIXEL2016.
 - [CMS Pixel Detector Upgrade TDR (2012)](memory/writing/writing-paper-pixel-upgrade-tdr.md) — Technical Design Report for the Pixel Detector Upgrade; dynamic-inefficiency analysis influenced the new readout chip design.
