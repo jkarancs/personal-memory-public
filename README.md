@@ -4,7 +4,7 @@
 the `visibility: public`, `status: active` subset of a private MemoryHub store and is
 itself a valid read-only hub store. Manual edits are overwritten on the next export.
 
-87 memories.
+88 memories.
 
 ## bio (2)
 
@@ -98,7 +98,7 @@ itself a valid read-only hub store. Manual edits are overwritten on the next exp
 - [Remote-first working style](memory/preference/preference-remote-first.md) — Highly productive working independently from a home office.
 - [Spec-driven, high quality standards](memory/preference/preference-spec-driven-quality.md) — Writes detailed specs and holds high standards even when AI generates the code.
 
-## writing (13)
+## writing (14)
 
 - [CMS Collaboration publications (1,000+)](memory/writing/writing-cms-publications.md) — Co-author on 1,000+ peer-reviewed CMS publications; personal contributions in SUSY and Pixel work.
 - [COVID-19 super-spreaders - a data-driven analysis (2020)](memory/writing/writing-covid-superspreader-analysis.md) — Public analysis arguing super-spreader events break SEIR models; a physicist's data-driven take.
@@ -113,3 +113,4 @@ itself a valid read-only hub store. Manual edits are overwritten on the next exp
 - [LinkedIn post - AI should navigate knowledge, not rediscover it](memory/writing/writing-post-ai-knowledge-base.md) — Published post on the agentic knowledge-base approach and context discipline.
 - [Price/performance agent workloads](memory/writing/writing-price-performance-agent-workloads.md) — Measuring agent jobs exposed an unreliable summary judge; pairwise comparisons and deterministic checks give a more careful basis for model choices.
 - [What Legacy Code Taught Me About Learning AI From Scratch](memory/writing/writing-what-legacy-code-taught-me-about-learning-ai-from-scratch.md) — LinkedIn post on what CERN legacy code taught me about durability, and building a transformer from scratch to learn AI fundamentals.
+- [Why my agents needed a memory](memory/writing/writing-why-my-agents-needed-a-memory.md) — Part 1 of a retrospective: how an argument about what AI agents should not load turned into a memory store for my own agents, and a personal site drawn from the same store.
