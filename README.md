@@ -4,7 +4,7 @@
 the `visibility: public`, `status: active` subset of a private MemoryHub store and is
 itself a valid read-only hub store. Manual edits are overwritten on the next export.
 
-90 memories.
+91 memories.
 
 ## bio (2)
 
@@ -98,8 +98,9 @@ itself a valid read-only hub store. Manual edits are overwritten on the next exp
 - [Remote-first working style](memory/preference/preference-remote-first.md) — Highly productive working independently from a home office.
 - [Spec-driven, high quality standards](memory/preference/preference-spec-driven-quality.md) — Writes detailed specs and holds high standards even when AI generates the code.
 
-## writing (16)
+## writing (17)
 
+- [Brakes before autonomy](memory/writing/writing-brakes-before-autonomy.md) — A retrospective episode: why I gave a team of AI agents spending limits, a kill switch and my approval before letting them build software on their own.
 - [CMS Collaboration publications (1,000+)](memory/writing/writing-cms-publications.md) — Co-author on 1,000+ peer-reviewed CMS publications; personal contributions in SUSY and Pixel work.
 - [COVID-19 super-spreaders - a data-driven analysis (2020)](memory/writing/writing-covid-superspreader-analysis.md) — Public analysis arguing super-spreader events break SEIR models; a physicist's data-driven take.
 - [Cutting agent cost](memory/writing/writing-cutting-agent-cost.md) — Cascade-a reduced measured coding-task cost by 70.5% on 13 golden tasks, with the crucial limit that escalation was never exercised.
